@@ -263,10 +263,8 @@ const Blog = () => {
   return (
     <section
       id="blog"
-      className="px-6 py-20 text-white md:px-12"
-    >
-      <div className="mx-auto max-w-6xl">
-
+ className="w-full px-4 py-20 text-white md:px-8"    >
+<div className="w-full">
         {/* Heading */}
         <div className="mb-14 text-center">
           <h2 className="mb-4 text-3xl font-bold md:text-5xl">

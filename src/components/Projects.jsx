@@ -13,9 +13,8 @@ const Projects = () => {
       transition={{ duration: 0.8, ease: "easeOut" }}
       viewport={{ once: true, amount: 0.2 }}
       id="projects"
-      className="bg-[#05040b]/40 px-6 py-20 text-white md:px-12"
-    >
-      <div className="mx-auto max-w-7xl">
+     className="bg-[#05040b]/40 px-4 py-16 text-white md:px-6 lg:px-8"    >
+      <div className="w-full">
 
         {/* Section Heading */}
         <h2 className="mb-4 text-center text-3xl font-bold md:text-5xl">
@@ -28,8 +27,7 @@ const Projects = () => {
         </p>
 
         {/* Project Cards */}
-        <div className="mx-auto grid max-w-6xl grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
-
+<div className="grid w-full grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((project, index) => (
             <ProjectCard
               key={index}

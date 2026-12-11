@@ -10,10 +10,8 @@ const navLinks = [
 ];
 
   return (
-    <footer className="bg-[#080711] border-t border-purple-500/15">
-
-      <div className="container mx-auto px-6 py-10">
-
+<footer className="w-full bg-[#080711] border-t border-purple-500/15">
+<div className="w-full px-4 sm:px-6 md:px-8 lg:px-10 py-10">
         {/* Top Footer */}
         <div className="flex flex-col md:flex-row justify-between items-center gap-6 mb-8">
 

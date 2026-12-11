@@ -115,15 +115,13 @@ const Contact = () => {
   return (
     <section
       id="contact"
-      className="relative py-20 px-6 bg-[#080711] overflow-hidden"
-    >
+className="relative w-full py-20 px-4 sm:px-6 md:px-8 lg:px-10 bg-[#080711] overflow-hidden">
       {/* Background Effects */}
       <div className="absolute top-20 left-0 w-72 h-72 bg-purple-600/10 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="absolute bottom-20 right-0 w-72 h-72 bg-purple-500/10 rounded-full blur-[120px] pointer-events-none" />
 
-      <div className="container mx-auto max-w-6xl relative z-10">
-
+<div className="relative z-10 w-full">
         {/* Section Heading */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}

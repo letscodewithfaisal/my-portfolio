@@ -34,10 +34,8 @@ const Navbar = () => {
   }, []);
 
   return (
-    <nav className="fixed w-full z-50 border-b border-purple-500/10 bg-[#07060d]/75 backdrop-blur-md py-4 px-8 shadow-lg">
-
-      <div className="container mx-auto flex justify-between items-center">
-
+<nav className="fixed top-0 left-0 w-full z-50 border-b border-purple-500/10 bg-[#07060d]/75 backdrop-blur-md py-4 px-4 sm:px-6 md:px-8 lg:px-10 shadow-lg">
+<div className="w-full flex justify-between items-center">
         {/* Logo */}
         <div>
           <a href="#home" className="text-3xl font-bold text-white">

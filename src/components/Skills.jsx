@@ -13,14 +13,12 @@ const Skills = () => {
   return (
     <section
       id="skills"
-      className="relative overflow-hidden bg-transparent px-6 py-24 text-white md:px-12"
-    >
+className="relative w-full overflow-hidden bg-transparent px-4 py-20 text-white sm:px-6 md:px-8 lg:px-10 md:py-24"    >
       {/* Background Effects */}
       <div className="pointer-events-none absolute left-0 top-20 size-72 rounded-full bg-purple-600/10 blur-[120px]" />
       <div className="pointer-events-none absolute bottom-10 right-0 size-72 rounded-full bg-blue-600/10 blur-[120px]" />
 
-      <div className="relative z-10 mx-auto max-w-7xl">
-
+<div className="relative z-10 w-full">
         {/* Section Heading */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
