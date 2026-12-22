@@ -32,7 +32,7 @@ const ProfileCard = ({
       initial={{ opacity: 0, y: 20, scale: 0.98 }}
       animate={{ opacity: 1, y: 0, scale: 1 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
-      className="relative w-full max-w-[114.5] rounded-[28px] bg-white p-3 text-[#242424] shadow-[0_20px_60px_rgba(0,0,0,0.22)] sm:p-10"
+      className="relative w-full max-w-115 rounded-[28px] bg-white p-3 text-[#242424] shadow-[0_20px_60px_rgba(0,0,0,0.22)] sm:p-8"
     >
       {/* Pastel gradient cover */}
       <div className="relative h-35 overflow-hidden rounded-[23px] bg-linear-to-br from-[#f8d9d1] via-[#e7d2f5] to-[#b8e4fa] sm:h-37.5">
