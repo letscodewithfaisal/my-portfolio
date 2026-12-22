@@ -5,7 +5,7 @@ import {
   FaCode,
 } from "react-icons/fa";
 
-import profileImg from "./profile.jpeg";
+import profileImg from "./profile.jpg";
 
 import projectImg1 from "./project1.avif";
 import projectImg2 from "./project2.avif";
@@ -13,6 +13,7 @@ import projectImg3 from "./project3.avif";
 import projectImg4 from "./project4.avif";
 import projectImg5 from "./project5.avif";
 import projectImg6 from "./project6.avif";
+import hammerCVImg from "./hammercv.png";
 
 // Main Assets
 export const assets = {
@@ -106,8 +107,25 @@ export const skills = [
   },
 ];
 
+// 
 // Projects Information
 export const projects = [
+  {
+    title: "HammerCV – AI Career Workspace",
+    description:
+      "An AI-powered SaaS platform built and launched to help job seekers analyze resumes, improve professional content, create professional resumes, and generate personalized cover letters.",
+    image: hammerCVImg,
+    tech: [
+      "React.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Supabase",
+      "PostgreSQL",
+      "Gemini API",
+    ],
+    demo: "https://hammercv.vercel.app/",
+    github: "#",
+  },
   {
     title: "Portfolio Website",
     description:

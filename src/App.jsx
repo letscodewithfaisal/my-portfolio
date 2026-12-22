@@ -1,22 +1,18 @@
+
 import { Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
 import Navbar from "./components/Navbar";
-import SpaceBackground from "./components/SpaceBackground";
-
 
 const App = () => {
   return (
-    <div className="relative min-h-screen text-white">
-      {/* One shared space background for every section (fixed, behind everything) */}
-      <SpaceBackground />
-
+    <div className="relative min-h-screen overflow-x-hidden bg-[#0b0b10] text-white">
       <Navbar />
 
-      <div className="relative z-10">
+      <main>
         <Routes>
           <Route path="/" element={<Home />} />
         </Routes>
-      </div>
+      </main>
     </div>
   );
 };

@@ -99,10 +99,10 @@ const HammerCVSection = () => {
 
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(139,92,246,0.09),transparent_50%)]" />
 
-      <div className="relative mx-auto w-full max-w-7xl">
+      <div className="relative mx-auto w-full w-full-7xl">
 
         {/* Section heading */}
-        <div className="mb-14 max-w-3xl">
+        <div className="mb-14 w-full-3xl">
           <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-violet-400/20 bg-violet-500/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-violet-300">
             <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" />
             Entrepreneurial Experience
@@ -110,12 +110,12 @@ const HammerCVSection = () => {
 
           <h2 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
             From Idea to{" "}
-            <span className="bg-gradient-to-r from-violet-400 via-fuchsia-400 to-cyan-400 bg-clip-text text-transparent">
+            <span className="bg-linear-to-r from-violet-400 via-fuchsia-400 to-cyan-400 bg-clip-text text-transparent">
               Live Product.
             </span>
           </h2>
 
-          <p className="mt-6 max-w-2xl text-base leading-8 text-slate-400 sm:text-lg">
+          <p className="mt-6 w-full text-base leading-8 text-slate-400 sm:text-lg">
             Building HammerCV — an AI-powered career workspace designed
             to help job seekers analyze, improve, and create professional
             resumes using modern web technologies and artificial intelligence.
@@ -142,7 +142,7 @@ const HammerCVSection = () => {
               </div>
 
               <div className="mb-5 flex items-center gap-4">
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-violet-400/20 bg-gradient-to-br from-violet-500/30 to-cyan-500/10 text-3xl font-bold text-violet-300 shadow-lg shadow-violet-500/10">
+                <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-violet-400/20 bg-linear-to-br from-violet-500/30 to-cyan-500/10 text-3xl font-bold text-violet-300 shadow-lg shadow-violet-500/10">
                   H
                 </div>
 
@@ -202,7 +202,7 @@ const HammerCVSection = () => {
                   href="https://hammercv.vercel.app/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group/btn inline-flex items-center gap-3 rounded-xl bg-gradient-to-r from-violet-600 to-fuchsia-600 px-6 py-4 text-sm font-bold text-white shadow-xl shadow-violet-900/30 transition duration-300 hover:-translate-y-1 hover:shadow-violet-500/30"
+                  className="group/btn inline-flex items-center gap-3 rounded-xl bg-linear-to-r from-violet-600 to-fuchsia-600 px-6 py-4 text-sm font-bold text-white shadow-xl shadow-violet-900/30 transition duration-300 hover:-translate-y-1 hover:shadow-violet-500/30"
                 >
                   Visit Live Website
                   <span className="transition-transform duration-300 group-hover/btn:translate-x-1">
@@ -224,7 +224,7 @@ const HammerCVSection = () => {
             </div>
 
             {/* Animated product preview */}
-            <div className="relative flex min-h-[440px] items-center justify-center overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-violet-500/15 via-slate-900 to-cyan-500/10 p-5 sm:p-8">
+            <div className="relative flex min-h-110 items-center justify-center overflow-hidden rounded-3xl border border-white/10 bg-linear-to-br from-violet-500/15 via-slate-900 to-cyan-500/10 p-5 sm:p-8">
 
               <div className="pointer-events-none absolute left-1/2 top-1/2 h-64 w-64 -translate-x-1/2 -translate-y-1/2 animate-pulse rounded-full bg-violet-500/15 blur-[90px]" />
 
@@ -246,7 +246,7 @@ const HammerCVSection = () => {
                   {/* Window header */}
                   <div className="flex items-center justify-between border-b border-white/10 px-5 py-4">
                     <div className="flex items-center gap-3">
-                      <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-violet-500 to-fuchsia-500 font-bold">
+                      <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-linear-to-br from-violet-500 to-fuchsia-500 font-bold">
                         H
                       </div>
                       <div>
@@ -375,7 +375,7 @@ const HammerCVSection = () => {
                 What makes HammerCV different?
               </h4>
 
-              <p className="mt-3 max-w-2xl text-sm leading-7 text-slate-400">
+              <p className="mt-3 max-w text-sm leading-7 text-slate-400">
                 A collection of practical career tools brought together
                 through AI integration and full-stack engineering.
               </p>
@@ -386,9 +386,9 @@ const HammerCVSection = () => {
               {features.map((feature, index) => (
                 <article
                   key={feature.title}
-                  className="group/card relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.025] p-6 transition duration-500 hover:-translate-y-2 hover:border-violet-400/40 hover:bg-white/[0.055] hover:shadow-xl hover:shadow-violet-950/20"
+                  className="group/card relative overflow-hidden rounded-2xl border border-white/10 bg-white/2.5 p-6 transition duration-500 hover:-translate-y-2 hover:border-violet-400/40 hover:bg-white/5.5 hover:shadow-xl hover:shadow-violet-950/20"
                 >
-                  <div className={`pointer-events-none absolute inset-0 bg-gradient-to-br ${feature.color} opacity-0 transition duration-500 group-hover/card:opacity-100`} />
+                  <div className={`pointer-events-none absolute inset-0 bg-linear-to-br ${feature.color} opacity-0 transition duration-500 group-hover/card:opacity-100`} />
 
                   <div className="relative">
                     <div className="mb-6 flex items-center justify-between">
@@ -409,7 +409,7 @@ const HammerCVSection = () => {
                       {feature.description}
                     </p>
 
-                    <div className="mt-5 h-px w-10 bg-gradient-to-r from-violet-400 to-cyan-400 transition-all duration-500 group-hover/card:w-full" />
+                    <div className="mt-5 h-px w-10 bg-linear-to-r from-violet-400 to-cyan-400 transition-all duration-500 group-hover/card:w-full" />
                   </div>
                 </article>
               ))}
@@ -418,7 +418,7 @@ const HammerCVSection = () => {
           </div>
 
           {/* Workflow demonstration */}
-          <div className="border-t border-white/10 bg-gradient-to-b from-violet-500/[0.04] to-transparent p-6 sm:p-10 lg:p-14">
+          <div className="border-t border-white/10 bg-linear-to-b from-violet-500/4 to-transparent p-6 sm:p-10 lg:p-14">
 
             <div className="mb-10 text-center">
               <p className="mb-3 text-xs font-bold uppercase tracking-[0.25em] text-cyan-400">
@@ -516,11 +516,11 @@ const HammerCVSection = () => {
         {/* Closing statement */}
         <div className="mt-16 text-center">
 
-          <div className="mx-auto mb-5 h-px w-24 bg-gradient-to-r from-transparent via-violet-400 to-transparent" />
+          <div className="mx-auto mb-5 h-px w-24 bg-linear-to-r from-transparent via-violet-400 to-transparent" />
 
           <h4 className="text-xl font-bold sm:text-2xl">
             Building products. Solving problems.
-            <span className="block mt-2 bg-gradient-to-r from-violet-400 to-cyan-400 bg-clip-text text-transparent">
+            <span className="block mt-2 bg-linear-to-r from-violet-400 to-cyan-400 bg-clip-text text-transparent">
               Turning ideas into reality.
             </span>
           </h4>
