@@ -32,10 +32,10 @@ const ProfileCard = ({
       initial={{ opacity: 0, y: 20, scale: 0.98 }}
       animate={{ opacity: 1, y: 0, scale: 1 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
-     className="relative w-full max-w-100 rounded-[28px] bg-white p-3 text-[#242424] shadow-[0_20px_60px_rgba(0,0,0,0.22)] sm:p-6"
+     className="relative w-full max-w-100 rounded-[28px] bg-white p-3 text-[#242424] shadow-[0_20px_60px_rgba(0,0,0,0.22)] sm:p-4"
     >
       {/* Pastel gradient cover */}
-      <div className="relative h-35 overflow-hidden rounded-[23px] bg-linear-to-br from-[#f8d9d1] via-[#e7d2f5] to-[#b8e4fa] sm:h-37.5">
+      <div className="relative h-28 overflow-hidden rounded-[23px] bg-linear-to-br from-[#f8d9d1] via-[#e7d2f5] to-[#b8e4fa] sm:h-30">
         <motion.div
           animate={{ x: [0, 12, 0], y: [0, 8, 0] }}
           transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
@@ -67,7 +67,7 @@ const ProfileCard = ({
       </div>
 
       {/* Profile picture */}
-      <div className="relative z-10 -mt-12.5 ml-5 h-25 w-25">
+      <div className="relative z-10 -mt-10 ml-5 h-22 w-22">
         <div className="h-full w-full rounded-full border-[5px] border-white bg-white p-0.5 shadow-md">
           <img
             src={avatar}
@@ -86,7 +86,7 @@ const ProfileCard = ({
       </div>
 
       {/* Name and role */}
-      <div className="mt-4 px-1">
+      <div className="mt-2 px-1">
         <div className="flex flex-wrap items-center gap-2">
           <h2 className="text-[26px] font-bold tracking-tight text-[#202124]">
             {name}
@@ -129,14 +129,14 @@ const ProfileCard = ({
       </div>
 
       {/* Bio */}
-      <p className="mt-3 px-1 text-[14px] leading-[1.6] text-[#65686d] sm:text-[15px]">
+      <p className="mt-2 px-1 text-[14px] leading-[1.6] text-[#65686d] sm:text-[15px]">
         I build modern web experiences and AI-powered products,
         turning ideas into useful digital solutions with React
         and thoughtful design.
       </p>
 
       {/* Skills */}
-      <div className="mt-4 flex flex-wrap items-center gap-2">
+      <div className="mt-3 flex flex-wrap items-center gap-2">
         <AnimatePresence initial={false}>
           {visibleSkills.map((skill) => (
             <motion.span
@@ -165,7 +165,7 @@ const ProfileCard = ({
       </div>
 
       {/* Statistics */}
-      <div className="mt-5 grid grid-cols-3 gap-2.5">
+      <div className="mt-3 grid grid-cols-3 gap-2.5">
         {[
           { value: "65+", label: "Articles" },
           { value: "20+", label: "Projects" },
@@ -173,7 +173,7 @@ const ProfileCard = ({
         ].map((stat) => (
           <div
             key={stat.label}
-            className="flex min-w-0 flex-col items-center justify-center rounded-[18px] bg-[#f6f6f6] px-2 py-3"
+            className="flex min-w-0 flex-col items-center justify-center rounded-[18px] bg-[#f6f6f6] px-2 py-2"
           >
             <span className="text-xl font-bold tracking-tight text-[#252525] sm:text-2xl">
               {stat.value}
@@ -186,7 +186,7 @@ const ProfileCard = ({
       </div>
 
       {/* Action buttons */}
-      <div className="mt-4 flex items-center gap-2.5">
+      <div className="mt-3 flex items-center gap-2">
        
 {/* Follow on LinkedIn */}
 <motion.button

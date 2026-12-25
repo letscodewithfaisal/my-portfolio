@@ -5,15 +5,15 @@ import {
   FaCode,
 } from "react-icons/fa";
 
-import profileImg from "./profile.jpg";
+import profileImg from "./profile.webp";
 
-import projectImg1 from "./project1.avif";
-import projectImg2 from "./project2.avif";
-import projectImg3 from "./project3.avif";
-import projectImg4 from "./project4.avif";
-import projectImg5 from "./project5.avif";
-import projectImg6 from "./project6.avif";
-import hammerCVImg from "./hammercv.png";
+import projectImg1 from "./project1.webp";
+import projectImg2 from "./project2.webp";
+import projectImg3 from "./project3.webp";
+import projectImg4 from "./project4.webp";
+import projectImg5 from "./project5.webp";
+import projectImg6 from "./project6.webp";
+import hammerCVImg from "./hammercv.webp";
 
 // Main Assets
 export const assets = {
@@ -58,6 +58,7 @@ export const skills = [
       "JavaScript ES6+",
       "TypeScript",
       "Tailwind CSS",
+      "shadcn/ui",
       "Responsive Design",
       "Cross-Browser Compatibility",
     ],
@@ -73,13 +74,14 @@ export const skills = [
       "React Hooks",
       "useState",
       "useEffect",
-      "Props & State",
+      "Zustand",
+      "Redux",
       "Component Architecture",
     ],
   },
   {
     number: "03",
-    title: "Backend & API Fundamentals",
+    title: "Learning backend development",
     description:
       "Understanding backend concepts and connecting frontend applications with APIs.",
     skills: [

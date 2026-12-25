@@ -1,16 +1,20 @@
-# React + Vite
+# Faisal Siddiqui — Frontend Developer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This portable edition includes the deployed React frontend, blog artwork, portrait, intro audio and original résumé.
 
-Currently, two official plugins are available:
+## Run on Windows
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+1. Install Node.js 24 with npm. Extract the ZIP.
+2. Open the folder containing package.json in VS Code and open Terminal > New Terminal.
+3. Run npm ci, followed by npm run dev.
+4. Open the local URL printed by Vite. Start at the homepage to see the intro.
 
-## React Compiler
+## Static deployment
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Run npm run build. The dist folder contains the static website. For Vercel use the Vite preset and dist output. The email form opens a draft in the visitor's email app.
 
-## Expanding the ESLint configuration
+This export uses public/resume.pdf. Review the file before publishing. Replacing that file on a static host requires a new deployment. Your existing private site continues to support updates at /manage. Files uploaded to cloud storage are not included in this ZIP.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Hosted version
+
+The hosted folder preserves the original server source, build scripts, manifest and package settings for reference. To reconstruct the Sites checkout in a separate copy, move hosted/scripts, hosted/worker and hosted/.openai to the project root and replace package.json with hosted/original-package.json. The hosted build needs Bash. The manager requires Sites authentication and an R2 bucket called BUCKET. Do not expose the Worker directly on a host that accepts user-supplied identity headers.
