@@ -82,15 +82,20 @@ export default function Hero() {
   className="heroViews"
   {...rise(0.45)}
 >
-  <span className="visitorPulse"></span>
+  <span
+    className="visitorPulse"
+    aria-hidden="true"
+  />
 
   <img
-    src="https://komarev.com/ghpvc/?username=faisalsiddiqui-vercel-portfolio&label=&color=15151f&style=flat-square"
+    src="https://komarev.com/ghpvc/?username=faisalsiddiqui-vercel-portfolio&label=&color=15151f&style=flat-square&base=212"
     alt="Profile visit count"
     referrerPolicy="no-referrer"
   />
 
-  <span className="visitorText">visits</span>
+  <span className="visitorText">
+    visits
+  </span>
 </motion.div>
 
         {/* HERO INTRO */}
@@ -104,15 +109,24 @@ export default function Hero() {
             Available for work
           </motion.div>
 
-          <h1>
-            <motion.span {...rise(0.08)}>
-              Faisal
-            </motion.span>{" "}
+      <h1
+  style={{
+    fontSize: "clamp(2.8rem, 5.5vw, 5.5rem)",
+    fontWeight: 800,
+    lineHeight: 1.05,
+    letterSpacing: "-0.05em",
+    color: "#ffffff",
+    margin: 0,
+  }}
+>
+  <motion.span {...rise(0.08)}>
+    Faisal
+  </motion.span>
 
-            <motion.span {...rise(0.19)}>
-              Siddiqui<span>.</span>
-            </motion.span>
-          </h1>
+  <motion.span {...rise(0.19)}>
+    Siddiqui<span style={{ color: "#bb9bff" }}>.</span>
+  </motion.span>
+</h1>
 
           <motion.div {...rise(0.32)}>
             <h2>Frontend Developer</h2>
