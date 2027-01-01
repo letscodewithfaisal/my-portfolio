@@ -78,16 +78,20 @@ export default function Hero() {
       >
         {/* PROFILE VIEWS */}
 
-        <motion.div
-          className="heroViews"
-          {...rise(0.45)}
-        >
-          <img
-            src="https://komarev.com/ghpvc/?username=faisalsiddiqui-vercel-portfolio&label=Profile%20views&color=7651b9&style=flat"
-            alt="Profile views"
-            referrerPolicy="no-referrer"
-          />
-        </motion.div>
+      <motion.div
+  className="heroViews"
+  {...rise(0.45)}
+>
+  <span className="visitorPulse"></span>
+
+  <img
+    src="https://komarev.com/ghpvc/?username=faisalsiddiqui-vercel-portfolio&label=&color=15151f&style=flat-square"
+    alt="Profile visit count"
+    referrerPolicy="no-referrer"
+  />
+
+  <span className="visitorText">visits</span>
+</motion.div>
 
         {/* HERO INTRO */}
 
@@ -258,3 +262,4 @@ export default function Hero() {
     </section>
   );
 }
+
