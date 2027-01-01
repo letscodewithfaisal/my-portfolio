@@ -115,3 +115,142 @@ nav.active{display:grid;position:absolute;inset:72px 0 auto;background:#11101afa
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 #home:has(.opening){z-index:10}
 body:has(.opening) header{visibility:hidden}
+
+
+/* ==============================
+   UPDATED TYPOGRAPHY
+============================== */
+
+/* Faisal Siddiqui */
+.intro h1 {
+  font-size: clamp(4.5rem, min(8.3vw, 12.6svh), 9.45rem);
+}
+
+/* Selected work, My toolkit, About me */
+.block h2 {
+  font-size: clamp(2.25rem, 4.5vw, 4.68rem);
+}
+
+/* From my blog and Let's work together */
+#blog.journal h2,
+#contact .closing h2 {
+  font-size: clamp(2.3rem, 4.95vw, 5.4rem);
+}
+
+/* ==============================
+   PROFILE VIEWS
+============================== */
+
+.heroViews {
+  position: absolute;
+  top: 102px;
+  right: 0;
+  height: 20px;
+  border-radius: 5px;
+  z-index: 2;
+}
+
+/* ==============================
+   GITHUB CONTRIBUTIONS
+============================== */
+
+.githubPanel {
+  padding: 16px;
+  background: #0d1117;
+  color: #e6edf3;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  overflow-x: auto;
+}
+
+.githubPanel > * {
+  margin-inline: auto;
+}
+
+.githubPanel::-webkit-scrollbar {
+  height: 4px;
+}
+
+.githubPanel::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 10px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 900px) {
+  .intro h1 {
+    font-size: clamp(3.6rem, 13.5vw, 5.76rem);
+  }
+
+  .heroViews {
+    top: 86px;
+  }
+}
+
+@media (max-width: 640px) {
+  .githubPanel {
+    padding: 12px;
+  }
+}
+
+/* ==============================
+   SMALLER HEADING SIZES
+============================== */
+
+.intro h1 {
+  font-size: clamp(4.5rem, min(8.3vw, 12.6svh), 9.45rem);
+}
+
+.block h2 {
+  font-size: clamp(2.25rem, 4.5vw, 4.68rem);
+}
+
+#blog.journal h2,
+#contact .closing h2 {
+  font-size: clamp(2.3rem, 4.95vw, 5.4rem);
+}
+
+/* ==============================
+   PROFILE VIEWS
+============================== */
+
+.heroViews {
+  position: absolute;
+  top: 108px;
+  right: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heroViews img {
+  display: block;
+  height: 23px;
+  width: auto;
+  border-radius: 5px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .intro h1 {
+    font-size: clamp(3.6rem, 13.5vw, 5.76rem);
+  }
+
+  .heroViews {
+    top: 88px;
+    right: 0;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 640px) {
+  .heroViews img {
+    height: 20px;
+  }
+}

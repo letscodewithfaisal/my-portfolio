@@ -1,0 +1,232 @@
+/* ==============================
+   GITHUB ACTIVITY
+============================== */
+
+.githubSection {
+  position: relative;
+  min-width: 0;
+}
+
+/* Heading */
+
+.githubHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 36px;
+}
+
+.githubSection .githubHeader h2 {
+  margin: 0;
+}
+
+.githubHeader h2 span {
+  color: var(--a);
+}
+
+/* GitHub profile link */
+
+.githubLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #b9b6c7;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+.githubLink:hover {
+  color: var(--a);
+}
+
+.githubLink svg {
+  font-size: 18px;
+}
+
+/* Calendar and year layout */
+
+.githubLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 110px;
+  gap: 24px;
+  align-items: start;
+}
+
+.githubContent {
+  min-width: 0;
+}
+
+.githubYearHeading {
+  font-size: 16px;
+  font-weight: 500;
+  color: #e6edf3;
+  margin: 0 0 12px;
+  letter-spacing: 0;
+}
+
+/* Contribution card */
+
+.githubCard {
+  width: 100%;
+  min-width: 0;
+  padding: 24px 20px;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.githubCalendar {
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  color: #e6edf3;
+
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Helvetica,
+    Arial,
+    sans-serif;
+
+  scrollbar-width: thin;
+  scrollbar-color: #30363d transparent;
+}
+
+.githubCalendar > * {
+  margin-inline: auto;
+}
+
+/* ==============================
+   YEAR SELECTOR
+============================== */
+
+.githubYears {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-top: 36px;
+}
+
+.githubYear {
+  width: 100%;
+  padding: 9px 16px;
+  background: transparent;
+  color: #9198a1;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s ease,
+              color 0.2s ease;
+}
+
+.githubYear:hover {
+  background: #21262d;
+  color: #ffffff;
+}
+
+.githubYear.active {
+  background: #1f6feb;
+  color: #ffffff;
+}
+
+.githubYear:focus-visible {
+  outline: 2px solid #58a6ff;
+  outline-offset: 3px;
+}
+
+/* Scrollbar */
+
+.githubCalendar::-webkit-scrollbar {
+  height: 5px;
+}
+
+.githubCalendar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.githubCalendar::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 10px;
+}
+
+/* ==============================
+   TABLET
+============================== */
+
+@media (max-width: 900px) {
+  .githubLayout {
+    grid-template-columns: minmax(0, 1fr) 85px;
+    gap: 16px;
+  }
+
+  .githubCard {
+    padding: 18px 14px;
+  }
+
+  .githubHeader {
+    margin-bottom: 28px;
+  }
+
+  .githubYear {
+    padding: 8px 12px;
+  }
+}
+
+/* ==============================
+   MOBILE
+============================== */
+
+@media (max-width: 640px) {
+  .githubHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .githubLayout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .githubYears {
+    grid-row: 1;
+    flex-direction: row;
+    padding-top: 0;
+    overflow-x: auto;
+    gap: 8px;
+    scrollbar-width: none;
+  }
+
+  .githubYears::-webkit-scrollbar {
+    display: none;
+  }
+
+  .githubYear {
+    width: auto;
+    flex-shrink: 0;
+    padding: 8px 18px;
+    text-align: center;
+  }
+
+  .githubCard {
+    padding: 16px 12px;
+  }
+
+  .githubYearHeading {
+    font-size: 14px;
+  }
+
+  .githubLink {
+    font-size: 14px;
+  }
+}
