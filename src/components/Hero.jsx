@@ -1,6 +1,7 @@
 import Opening from "./Opening";
 import { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
+import VisitorCounter from "./VisitorCounter";
 
 import {
   FiDownload,
@@ -78,26 +79,7 @@ export default function Hero() {
       >
         {/* PROFILE VIEWS */}
 
-      <motion.div
-  className="heroViews"
-  {...rise(0.45)}
->
-  <span
-    className="visitorPulse"
-    aria-hidden="true"
-  />
-
-  <img
-    src="https://komarev.com/ghpvc/?username=faisalsiddiqui-vercel-portfolio&label=&color=15151f&style=flat-square&base=212"
-    alt="Profile visit count"
-    referrerPolicy="no-referrer"
-  />
-
-  <span className="visitorText">
-    visits
-  </span>
-</motion.div>
-
+      <VisitorCounter />
         {/* HERO INTRO */}
 
         <div className="intro">
